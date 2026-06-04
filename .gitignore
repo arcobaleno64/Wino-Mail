@@ -402,3 +402,5 @@ Wino/obj/x86/Debug/XamlSaveStateFile.xml
 /.claude/settings.local.json
 scripts/translate_resources.local.bat
 .omc/
+Wino-Safe-handoff.zip
+claude-code-wino-mail-security-mode-full-prompt.md
